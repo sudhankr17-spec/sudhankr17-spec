@@ -7,6 +7,20 @@ I help people find and follow public information in Tamil Nadu. At TNDIPR Media 
 
 I’ve run **15+ statewide campaigns** covering elections, welfare schemes, monsoon emergencies and the state budget. Together, they drew **79,000+ active participants**.
 
+## Projects
+
+### TNDIPR · English content cards
+
+These six cards show how I adapt public information for different audiences, from a match countdown for hockey fans to a clean-air message for families celebrating Bhogi. Select a card to read the full design.
+
+| FIH Junior World Cup countdown | Namakkal trophy tour | Chennai Open 2025 |
+| :---: | :---: | :---: |
+| [![FIH Junior World Cup countdown](hockey-countdown.jpg)](hockey-countdown.jpg) | [![Namakkal trophy tour](namakkal-trophy-tour.jpg)](namakkal-trophy-tour.jpg) | [![Chennai Open 2025](chennai-open.jpg)](chennai-open.jpg) |
+
+| Clean air for Bhogi | Tamil Nadu International Kite Festival | From Lab to Market |
+| :---: | :---: | :---: |
+| [![Clean air for Bhogi](bhogi-clean-air.jpg)](bhogi-clean-air.jpg) | [![Tamil Nadu International Kite Festival](kite-festival.jpg)](kite-festival.jpg) | [![From Lab to Market](lab-to-market.jpg)](lab-to-market.jpg) |
+
 ## Selected work
 
 ### Growing a WhatsApp channel from zero to 420,000+ followers
