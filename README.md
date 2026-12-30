@@ -11,15 +11,18 @@ I’ve run **15+ statewide campaigns** covering elections, welfare schemes, mons
 
 ### TNDIPR · English content cards
 
-These six cards show how I adapt public information for different audiences, from a match countdown for hockey fans to a clean-air message for families celebrating Bhogi. Select a card to read the full design.
+Three posts from [@tndipr](https://www.instagram.com/tndipr/), ranked by likes at the time of capture. Select a screenshot to open the Instagram post.
 
-| FIH Junior World Cup countdown | Namakkal trophy tour | Chennai Open 2025 |
+| **115 likes** | **25 likes** | **18 likes** |
 | :---: | :---: | :---: |
-| [![FIH Junior World Cup countdown](hockey-countdown.jpg)](hockey-countdown.jpg) | [![Namakkal trophy tour](namakkal-trophy-tour.jpg)](namakkal-trophy-tour.jpg) | [![Chennai Open 2025](chennai-open.jpg)](chennai-open.jpg) |
+| [![Tamil Nadu International Kite Festival · 115 likes](https://github.com/user-attachments/assets/5ba74aec-6d7d-4cbf-aef0-f81bf38c9469)](https://www.instagram.com/p/DNNzgRzpgnx/) | [![Chennai Open 2025 · 25 likes](https://github.com/user-attachments/assets/547d3130-c212-474d-a77c-c0bf58dd3b31)](https://www.instagram.com/p/DP6NIGbiWf9/) | [![FIH Junior World Cup countdown · 18 likes](https://github.com/user-attachments/assets/4a8ccd97-d857-4db5-8c10-545db7de0f3e)](https://www.instagram.com/p/DRejZ1zCedu/) |
+| [Tamil Nadu International Kite Festival](kite-festival.jpg)<br>11 Aug 2025 | [Chennai Open 2025](chennai-open.jpg)<br>17 Oct 2025 | [FIH Junior World Cup countdown](hockey-countdown.jpg)<br>25 Nov 2025 |
 
-| Clean air for Bhogi | Tamil Nadu International Kite Festival | From Lab to Market |
+### More original artwork
+
+| Clean air for Bhogi | Namakkal trophy tour | From Lab to Market |
 | :---: | :---: | :---: |
-| [![Clean air for Bhogi](bhogi-clean-air.jpg)](bhogi-clean-air.jpg) | [![Tamil Nadu International Kite Festival](kite-festival.jpg)](kite-festival.jpg) | [![From Lab to Market](lab-to-market.jpg)](lab-to-market.jpg) |
+| [![Clean air for Bhogi](bhogi-clean-air.jpg)](bhogi-clean-air.jpg) | [![Namakkal trophy tour](namakkal-trophy-tour.jpg)](namakkal-trophy-tour.jpg) | [![From Lab to Market](lab-to-market.jpg)](lab-to-market.jpg) |
 
 ## Selected work
 
