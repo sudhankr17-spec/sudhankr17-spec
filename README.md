@@ -37,7 +37,7 @@ I wrote a shared publishing guide covering hashtags, posting schedules and conte
 
 ## Background
 
-I work as a **Technical Assistant specializing in social media and digital growth** at TNDIPR Media Hub through Zigma Technology. Previously, I managed social media, SEO and content marketing for eight or more client brands at Night Empire Design Studio.
+I work as a **Department Coordinator for social media and digital growth** at TNDIPR Media Hub through Zigma Technology. Previously, I managed social media, SEO and content marketing for eight or more client brands at Night Empire Design Studio.
 
 I hold a BSc in Visual Communication from VLB Janakiammal College of Arts and Science.
 
